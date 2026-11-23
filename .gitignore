@@ -1,0 +1,8 @@
+
+# Secrets: never commit env files or keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.dev.vars
